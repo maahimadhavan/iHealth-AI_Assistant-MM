@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu","ai2a.appinventor.mit.edu"],"YaVersion":"239","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"32","ActionBar":"True","AlignHorizontal":"3","AppName":"Entrepreneurship_Project","BackgroundColor":"&HFF000000","Title":"Homepage","Uuid":"0","$Components":[{"$Name":"title","$Type":"Label","$Version":"6","FontSize":"80","FontTypeface":"3","Text":"iHealth","TextColor":"&HFF00FFFF","Uuid":"1782203817"},{"$Name":"HorizontalArrangement1","$Type":"HorizontalArrangement","$Version":"4","Uuid":"-1712266707"},{"$Name":"Label1","$Type":"Label","$Version":"6","FontBold":"True","FontSize":"16","FontTypeface":"2","Text":"Click the button to start","TextColor":"&HFFFFFFFF","Uuid":"-1262501313"},{"$Name":"Image1","$Type":"Image","$Version":"8","Clickable":"True","Height":"-1030","Width":"-1030","Picture":"playbutton-removebg-preview.png","Uuid":"-1764362348"}]}}
+|#

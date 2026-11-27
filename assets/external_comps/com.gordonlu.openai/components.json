@@ -1,0 +1,328 @@
+[{
+ "categoryString": "EXTENSION",
+ "dateBuilt": "2023-05-14T17:39:08+0800",
+ "nonVisible": "true",
+ "iconName": "aiwebres/icon.png",
+ "methods": [
+  {
+   "deprecated": "false",
+   "name": "Chat",
+   "description": "Chats with the OpenAI bot, with your query and your API key. Choose a model to talk to with the model parameter. Higher values for the temperature parameter like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. The temperature MUST be between 0 and 2 inclusively.\nStarting from version 4, you must input a model code instead of the model name from the OpenAI documentation. A model code corresponds to a model name. Find a list of model codes and their corresponding model names in the documentation. The role parameter specifies the role of the user - do you want to talk to the OpenAI bot as a user or an assistant?",
+   "params": [
+    {
+     "name": "prompt",
+     "type": "text"
+    },
+    {
+     "name": "model",
+     "type": "text"
+    },
+    {
+     "name": "apiKey",
+     "type": "text"
+    },
+    {
+     "name": "maxTokens",
+     "type": "number"
+    },
+    {
+     "name": "temperature",
+     "type": "number"
+    },
+    {
+     "helper": {
+      "data": {
+       "defaultOpt": "User",
+       "underlyingType": "java.lang.String",
+       "options": [
+        {
+         "deprecated": "false",
+         "name": "User",
+         "description": "Option for User",
+         "value": "user"
+        },
+        {
+         "deprecated": "false",
+         "name": "System",
+         "description": "Option for System",
+         "value": "system"
+        },
+        {
+         "deprecated": "false",
+         "name": "Assistant",
+         "description": "Option for Assistant",
+         "value": "assistant"
+        }
+       ],
+       "className": "com.gordonlu.openai.helpers.Role",
+       "tag": "Role",
+       "key": "Role"
+      },
+      "type": "OPTION_LIST"
+     },
+     "name": "role",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "EditText",
+   "description": "Requests OpenAI to edit this text, according to the instruction that you have given.  The temperature parameter decides the type of answer that the bot will give you. Try values closer to 1 for creative answers, and values closer to 0 for informative answers. The temperature parameter MUST be a value between 0 and 1 inclusively. This block ONLY uses the Davinci model.",
+   "params": [
+    {
+     "name": "input",
+     "type": "text"
+    },
+    {
+     "name": "instruction",
+     "type": "text"
+    },
+    {
+     "name": "apiKey",
+     "type": "text"
+    },
+    {
+     "name": "temperature",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "GenerateImage",
+   "description": "Requests OpenAI to generate an image. The prompt is what the image should draw, such as a monkey holding a banana. The size parameter decides how large the output should be (in pixels); there are only three acceptable values, defined in the helper block Size.",
+   "params": [
+    {
+     "name": "prompt",
+     "type": "text"
+    },
+    {
+     "name": "apiKey",
+     "type": "text"
+    },
+    {
+     "helper": {
+      "data": {
+       "defaultOpt": "Square256",
+       "underlyingType": "java.lang.String",
+       "options": [
+        {
+         "deprecated": "false",
+         "name": "Square256",
+         "description": "Option for Square256",
+         "value": "256x256"
+        },
+        {
+         "deprecated": "false",
+         "name": "Square512",
+         "description": "Option for Square512",
+         "value": "512x512"
+        },
+        {
+         "deprecated": "false",
+         "name": "Square1024",
+         "description": "Option for Square1024",
+         "value": "1024x1024"
+        }
+       ],
+       "className": "com.gordonlu.openai.helpers.Size",
+       "tag": "Size",
+       "key": "Size"
+      },
+      "type": "OPTION_LIST"
+     },
+     "name": "size",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "ModerateText",
+   "description": "The moderation API is a service provided by OpenAI that allows you to check whether a text contains inappropriate or offensive information. Put the text that you want to analyze in the input parameter, and supply the block with an API key.",
+   "params": [
+    {
+     "name": "input",
+     "type": "text"
+    },
+    {
+     "name": "apiKey",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "Stream",
+   "description": "Similar to Chat but gets response in chunks, with your query and your API key. Choose a model to talk to with the model parameter. Higher values for the temperature parameter like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. The temperature MUST be between 0 and 2 inclusively.\nStarting from version 4, you must input a model code instead of the model name from the OpenAI documentation. A model code corresponds to a model name. Find a list of model codes and their corresponding model names in the documentation. The ID parameter is just for you to keep track  of the response; you can set it to any integer. The response won't be affected by the ID parameter. A model code corresponds to a model name. Find a list of model codes and their corresponding model names in the documentation. The role parameter specifies the role of the user - do you want to talk to the OpenAI bot as a user or an assistant?",
+   "params": [
+    {
+     "name": "id",
+     "type": "number"
+    },
+    {
+     "name": "prompt",
+     "type": "text"
+    },
+    {
+     "name": "model",
+     "type": "text"
+    },
+    {
+     "name": "apiKey",
+     "type": "text"
+    },
+    {
+     "name": "maxTokens",
+     "type": "number"
+    },
+    {
+     "name": "temperature",
+     "type": "number"
+    },
+    {
+     "helper": {
+      "data": {
+       "defaultOpt": "User",
+       "underlyingType": "java.lang.String",
+       "options": [
+        {
+         "deprecated": "false",
+         "name": "User",
+         "description": "Option for User",
+         "value": "user"
+        },
+        {
+         "deprecated": "false",
+         "name": "System",
+         "description": "Option for System",
+         "value": "system"
+        },
+        {
+         "deprecated": "false",
+         "name": "Assistant",
+         "description": "Option for Assistant",
+         "value": "assistant"
+        }
+       ],
+       "className": "com.gordonlu.openai.helpers.Role",
+       "tag": "Role",
+       "key": "Role"
+      },
+      "type": "OPTION_LIST"
+     },
+     "name": "role",
+     "type": "text"
+    }
+   ]
+  }
+ ],
+ "blockProperties": [],
+ "helpUrl": "",
+ "licenseName": "",
+ "type": "com.gordonlu.openai.OpenAI",
+ "androidMinSdk": 7,
+ "version": "5",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "OpenAI",
+ "helpString": "An extension that allows you to use AI and connect with OpenAI. Created by Gordon.",
+ "properties": [],
+ "events": [
+  {
+   "deprecated": "false",
+   "name": "EditedInput",
+   "description": "This event is fired when OpenAI has edited your input from the EditText block!",
+   "params": [
+    {
+     "name": "output",
+     "type": "text"
+    },
+    {
+     "name": "tokensSpent",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "Error",
+   "description": "This error is fired when an error has occurred. The block parameter tells you which block has fired the event.",
+   "params": [
+    {
+     "name": "error",
+     "type": "text"
+    },
+    {
+     "name": "block",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "FinishedStream",
+   "description": "This event is fired when all chunks of the stream are returned via the GotStream event.",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "GeneratedImage",
+   "description": "This event is fired when OpenAI has generated an image of your choice!",
+   "params": [{
+    "name": "imageUrl",
+    "type": "text"
+   }]
+  },
+  {
+   "deprecated": "false",
+   "name": "GotStream",
+   "description": "This event is fired when OpenAI has responded to your stream request. The response parameter is the responded chunk.",
+   "params": [
+    {
+     "name": "id",
+     "type": "number"
+    },
+    {
+     "name": "response",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "ModeratedText",
+   "description": "This event is fired when OpenAI has moderated the text you inputted in the ModerateText block! 'flagged' refers to whether the text contains indecent information in general.",
+   "params": [
+    {
+     "name": "flagged",
+     "type": "boolean"
+    },
+    {
+     "name": "categoryFlags",
+     "type": "dictionary"
+    },
+    {
+     "name": "categoryScores",
+     "type": "dictionary"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "RespondedToChat",
+   "description": "This event is fired when OpenAI has responded to your question from the Chat block!",
+   "params": [
+    {
+     "name": "response",
+     "type": "text"
+    },
+    {
+     "name": "tokensSpent",
+     "type": "number"
+    }
+   ]
+  }
+ ]
+}]
