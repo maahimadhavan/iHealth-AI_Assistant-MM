@@ -11,3 +11,49 @@ A health app built in MIT App Inventor with an AI assistant that gives suggestio
 - **Delete history:** users can clear all saved history with one tap.
 - **Nearby facilities map:** find the closest hospitals, pharmacies, and ERs
   using the phone's location sensor and Google Maps.
+
+
+## How it works
+
+- **ChatBot component** sends the user's question and returns a response.
+- **TinyDB** stores each question and answer under a timestamp tag
+  (`Clock.FormatDateTime`), so new entries never overwrite old ones.
+- **LocationSensor + WebViewer** build a Google Maps search URL from the
+  user's coordinates, with a fallback "near me" search if no location is found yet.
+
+## How to open the project
+
+1. Download the `.aia` file from this repo.
+2. Go to [MIT App Inventor](https://ai2.appinventor.mit.edu).
+3. Choose **Projects → Import project (.aia) from my computer**.
+4. Test it with the MIT AI2 Companion app on your phone.
+
+## Screenshots
+
+(Add your screenshots here, for example:)
+![Chat screen](screenshots/chat.png)
+![Map screen](screenshots/map.png)
+
+## Challenges and what I learned
+
+- **History only saved one entry.** TinyDB overwrites values that share a tag, and
+  my tag was blank because the text box was cleared before the response arrived.
+  I fixed it by saving the question in a global variable and using a timestamp
+  as a unique tag.
+- **Google Maps in a WebViewer.** It failed in the web emulator and showed an
+  "open in app" prompt on phones. I experimented with different URL formats to
+  reduce that prompt.
+- **Debugging across devices.** Some components, like ActivityStarter, are
+  Android-only, which taught me to check platform support when testing on iPhone.
+
+## Limitations
+
+- Requires an internet connection and location permission.
+- Map behavior varies by device and browser.
+- Chatbot responses may be inaccurate and should not replace a doctor.
+
+## Future improvements
+
+- Show results inside the app with the built-in Map component and OpenStreetMap data
+- Sort history by date and add a search bar
+- Add a confirmation prompt before deleting history
