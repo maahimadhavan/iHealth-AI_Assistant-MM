@@ -1,28 +1,32 @@
-# iHealth-AI_Assistant-MM
-A health app built in MIT App Inventor with an AI assistant that gives suggestions for health problems, saved chat history, and a location-based map to find nearby hospitals, pharmacies, and ERs.
+# iHealth AI Assistant
 
+A mobile health app built with MIT App Inventor for communities with limited
+access to medical care. It gives general self-care suggestions, saves past
+conversations, and helps users find the nearest hospitals, pharmacies, and ERs.
+
+> **Disclaimer:** This app is not a substitute for professional medical advice.
+> In an emergency, call 911.
 
 ## Why I built this
 
 Many communities have limited access to medical facilities, whether because of
-distance, cost, or a shortage of clinics. iHealth AI Assistant is designed to
-help people in those situations take a sensible first step. It gives general
-self-care suggestions for health concerns, and if something sounds serious, it
-helps users find the nearest hospital, pharmacy, or ER.
-
-It does not replace a doctor. It is meant to help people decide what to do
-next, especially when care isn't close by.
+distance, cost, or a shortage of clinics. This app is designed to help people in
+those situations take a sensible first step. It gives general self-care
+suggestions, and if something sounds serious, it helps users find the nearest
+care. It does not replace a doctor.
 
 
 ## Features
 
-- **AI health assistant:** users describe a symptom or health concern and get
-  general suggestions, such as self-care tips and when to see a doctor.
-- **Search history:** every question and answer is saved with a unique timestamp,
+- **AI health assistant:** users describe a symptom or concern and get general
+  self-care suggestions, plus guidance on when to see a doctor.
+- **Chat history:** every question and answer is saved with a unique timestamp
   so users can look back on past conversations.
 - **Delete history:** users can clear all saved history with one tap.
 - **Nearby facilities map:** find the closest hospitals, pharmacies, and ERs
-  using the phone's location sensor and Google Maps.
+  using the phone's location and Google Maps.
+- **Safety prompts:** the assistant is instructed not to diagnose and to direct
+  emergencies to 911.
 
 
 ## How it works
@@ -32,6 +36,9 @@ next, especially when care isn't close by.
   (`Clock.FormatDateTime`), so new entries never overwrite old ones.
 - **LocationSensor + WebViewer** build a Google Maps search URL from the
   user's coordinates, with a fallback "near me" search if no location is found yet.
+- **Prompt design:** each question is sent to the chatbot with instructions to give
+  short self-care suggestions, avoid diagnosing, and recommend emergency care when
+  needed.
 
 ## How to open the project
 
@@ -66,6 +73,8 @@ Map Screen <img width="2048" height="1845" alt="unnamed" src="https://github.com
 
 ## Future improvements
 
-- Show results inside the app with the built-in Map component and OpenStreetMap data
-- Sort history by date and add a search bar
-- Add a confirmation prompt before deleting history
+- Offline tips for common conditions
+- Support for multiple languages
+- A setting for the local emergency number
+- Showing results inside the app with the built-in Map component
+- Testing with real users from the communities it's meant to serve
