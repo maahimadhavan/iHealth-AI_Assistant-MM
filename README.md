@@ -2,6 +2,18 @@
 A health app built in MIT App Inventor with an AI assistant that gives suggestions for health problems, saved chat history, and a location-based map to find nearby hospitals, pharmacies, and ERs.
 
 
+## Why I built this
+
+Many communities have limited access to medical facilities, whether because of
+distance, cost, or a shortage of clinics. iHealth AI Assistant is designed to
+help people in those situations take a sensible first step. It gives general
+self-care suggestions for health concerns, and if something sounds serious, it
+helps users find the nearest hospital, pharmacy, or ER.
+
+It does not replace a doctor. It is meant to help people decide what to do
+next, especially when care isn't close by.
+
+
 ## Features
 
 - **AI health assistant:** users describe a symptom or health concern and get
