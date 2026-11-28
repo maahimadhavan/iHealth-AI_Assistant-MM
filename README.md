@@ -30,9 +30,9 @@ A health app built in MIT App Inventor with an AI assistant that gives suggestio
 
 ## Screenshots
 
-(Add your screenshots here, for example:)
-![Chat screen](screenshots/chat.png)
-![Map screen](screenshots/map.png)
+![Chat screen] (<img width="480" height="614" alt="Screenshot 2026-11-27 at 3 37 44 PM" src="https://github.com/user-attachments/assets/0eddb4ba-e2a5-4eb2-ab91-93911af5b129" />)
+
+![Map screen](<img width="2048" height="1845" alt="unnamed" src="https://github.com/user-attachments/assets/7c530fd0-e05e-4b7c-99d5-88afd24f94f9" />)
 
 ## Challenges and what I learned
 
